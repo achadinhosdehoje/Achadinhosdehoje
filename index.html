@@ -73,6 +73,8 @@
   .info h3{font-size:15px;line-height:1.3;min-height:39px}
   .price{color:var(--accent);font-weight:900;font-size:21px;letter-spacing:-.01em;margin-top:auto}
   .price small{display:block;color:var(--muted);font-size:11px;font-weight:600}
+  .old-price{color:var(--muted);font-size:13px;font-weight:600;text-decoration:line-through;margin-top:auto}
+  .old-price + .price{margin-top:0}
   .btn{display:block;text-align:center;background:var(--accent);color:var(--accent-ink);font-weight:900;
        text-decoration:none;padding:12px;border-radius:12px;font-size:14px;margin-top:8px;transition:filter .15s}
   .btn:hover{filter:brightness(1.07)}
@@ -112,7 +114,7 @@
     <div class="stats">
       <span class="stat"><b id="total">…</b> ofertas</span>
       <span class="stat"><b id="totalCats">…</b> categorias</span>
-      <span class="stat">Preços sujeitos à loja</span>
+      <span class="stat">Preços conferidos em <b>17/12/2026</b></span>
     </div>
   </section>
 
@@ -166,7 +168,9 @@ function card(p) {
   artigo.className = 'card';
 
   const thumb = document.createElement('div'); thumb.className = 'thumb';
-  const badge = document.createElement('span'); badge.className = 'badge'; badge.textContent = 'Oferta';
+  const badge = document.createElement('span'); badge.className = 'badge';
+  const desconto = p.precoAntigo ? Math.round((1 - precoNumero(p.preco) / precoNumero(p.precoAntigo)) * 100) : 0;
+  badge.textContent = desconto > 0 ? '-' + desconto + '%' : 'Oferta';
   const img = document.createElement('img');
   img.src = p.img; img.alt = p.nome; img.loading = 'lazy'; img.decoding = 'async';
   const heart = document.createElement('button');
@@ -185,13 +189,20 @@ function card(p) {
   const cat = document.createElement('span'); cat.className = 'cat'; cat.textContent = p.categoria || 'Ofertas';
   const nome = document.createElement('h3'); nome.textContent = p.nome;
   const preco = document.createElement('div'); preco.className = 'price';
-  preco.textContent = p.preco;
+  preco.textContent = p.preco + (p.obs ? ' ' + p.obs : '');
   const nota = document.createElement('small'); nota.textContent = 'Confira o preço atual na loja';
   preco.append(nota);
+  if (p.precoAntigo) {
+    const antigo = document.createElement('div');
+    antigo.className = 'old-price'; antigo.textContent = p.precoAntigo;
+    info.append(cat, nome, antigo, preco);
+  } else {
+    info.append(cat, nome, preco);
+  }
   const btn = document.createElement('a');
   btn.className = 'btn'; btn.href = p.link; btn.target = '_blank'; btn.rel = 'noopener sponsored';
   btn.textContent = 'VER OFERTA ↗';
-  info.append(cat, nome, preco, btn);
+  info.append(btn);
 
   artigo.append(thumb, info);
   return artigo;

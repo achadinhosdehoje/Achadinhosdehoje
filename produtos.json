@@ -2,98 +2,88 @@
   {
     "nome": "Fones Oppo Enco Buds3",
     "categoria": "Áudio",
-    "preco": "R$ 269,10",
+    "preco": "R$ 399",
+    "precoAntigo": "R$ 598,90",
     "img": "imagens/oppo.jpg",
     "link": "https://meli.la/1xBxRtS"
   },
   {
-    "nome": "Kit Ferramentas 58 Pcs",
+    "nome": "Kit Ferramentas 58 Peças Cietec",
     "categoria": "Casa e Ferramentas",
-    "preco": "R$ 126,24",
+    "preco": "R$ 136,24",
+    "precoAntigo": "R$ 159,90",
     "img": "imagens/kit-58pcs.jpg",
     "link": "https://meli.la/2TBjLMD"
   },
   {
-    "nome": "Suporte Notebook",
-    "categoria": "Informática",
-    "preco": "R$ 49,90",
-    "img": "imagens/suporte-notebook.jpg",
-    "link": "https://meli.la/25Ao3R2"
-  },
-  {
-    "nome": "VAIO FE16",
-    "categoria": "Informática",
-    "preco": "R$ 3.989",
-    "img": "imagens/vaio-fe16.jpg",
-    "link": "https://meli.la/2oTMwT8"
-  },
-  {
-    "nome": "Philco 32 Roku",
+    "nome": "Smart TV Philco 32\" Roku",
     "categoria": "TV e Games",
-    "preco": "R$ 989",
+    "preco": "R$ 1.099",
+    "precoAntigo": "R$ 1.299",
     "img": "imagens/philco-32.jpg",
     "link": "https://meli.la/1VPbEqW"
   },
   {
-    "nome": "Caixa Bluetooth",
+    "nome": "Caixa de Som Inteligente Alaxe Bluetooth",
     "categoria": "Áudio",
-    "preco": "R$ 89,10",
+    "preco": "R$ 65,99",
+    "precoAntigo": "R$ 135",
     "img": "imagens/alexa.jpg",
     "link": "https://meli.la/1QHxaUj"
   },
   {
-    "nome": "PulseBox 1400W",
+    "nome": "Caixa de Som PulseBox 3 1400W",
     "categoria": "Áudio",
-    "preco": "R$ 1.169,91",
+    "preco": "R$ 899,10",
+    "precoAntigo": "R$ 1.549",
+    "obs": "no Pix",
     "img": "imagens/pulsebox.jpg",
     "link": "https://meli.la/1zFMo5j"
   },
   {
-    "nome": "VR Box 2.0",
+    "nome": "Óculos VR Box 2.0",
     "categoria": "TV e Games",
-    "preco": "R$ 48,88",
+    "preco": "R$ 64,98",
+    "precoAntigo": "R$ 102,99",
     "img": "imagens/vrbox.jpg",
     "link": "https://meli.la/1Mur1wE"
   },
   {
-    "nome": "Smartwatch S10",
-    "categoria": "Acessórios",
-    "preco": "R$ 63,54",
-    "img": "imagens/smartwatch-s10.jpg",
-    "link": "https://meli.la/2L9RBiA"
-  },
-  {
-    "nome": "Galaxy S25",
+    "nome": "Samsung Galaxy S25 5G 256GB",
     "categoria": "Celulares",
-    "preco": "R$ 3.628",
+    "preco": "R$ 3.693",
+    "obs": "no Pix",
     "img": "imagens/galaxy-s25.jpg",
     "link": "https://meli.la/11NZrW2"
   },
   {
-    "nome": "iPhone 18 Pro Max",
+    "nome": "iPhone 18 Pro Max 512GB",
     "categoria": "Celulares",
-    "preco": "R$ 13.049",
+    "preco": "R$ 12.324",
+    "precoAntigo": "R$ 14.499",
     "img": "imagens/iphone-18.jpg",
     "link": "https://meli.la/2ykWXcC"
   },
   {
-    "nome": "Power Bank Magsafe",
+    "nome": "Power Bank MagSafe 10.000mAh",
     "categoria": "Acessórios",
-    "preco": "R$ 37,90",
+    "preco": "R$ 36,15",
     "img": "imagens/powerbank-magsafe.jpg",
     "link": "https://meli.la/11AvVLu"
   },
   {
-    "nome": "Headphone Dapon",
+    "nome": "Headphone Bluetooth Dapon H02D",
     "categoria": "Áudio",
-    "preco": "R$ 64,40",
+    "preco": "R$ 75,66",
+    "precoAntigo": "R$ 149",
     "img": "imagens/headphone-dapon.jpg",
     "link": "https://meli.la/2FzbuHx"
   },
   {
-    "nome": "Power Bank 20.000mAh",
+    "nome": "Power Bank 20.000mAh 22,5W",
     "categoria": "Acessórios",
-    "preco": "R$ 64,89",
+    "preco": "R$ 72,90",
+    "precoAntigo": "R$ 109,90",
     "img": "imagens/powerbank-20000.jpg",
     "link": "https://meli.la/2yebadn"
   }
