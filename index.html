@@ -206,7 +206,7 @@ function card(p) {
   thumb.append(badge, img, heart);
 
   const info = document.createElement('div'); info.className = 'info';
-  const cat = document.createElement('span'); cat.className = 'cat'; cat.textContent = p.categoria || 'Ofertas';
+  const cat = document.createElement('span'); cat.className = 'cat'; cat.textContent = (p.categoria || 'Ofertas') + (p.loja ? ' · ' + p.loja : '');
   const nome = document.createElement('h3'); nome.textContent = p.nome;
   const preco = document.createElement('div'); preco.className = 'price';
   preco.textContent = p.preco + (p.obs ? ' ' + p.obs : '');
@@ -233,7 +233,7 @@ function render() {
   let lista = produtos.filter(p =>
     (categoriaAtiva === 'Todas' || p.categoria === categoriaAtiva) &&
     (!apenasFavoritos || favoritos.has(p.nome)) &&
-    (!termo || normalizar(p.nome + ' ' + (p.categoria || '')).includes(termo))
+    (!termo || normalizar(p.nome + ' ' + (p.categoria || '') + ' ' + (p.loja || '')).includes(termo))
   );
   if (ordenar.value === 'menor') lista.sort((a, b) => precoNumero(a.preco) - precoNumero(b.preco));
   if (ordenar.value === 'maior') lista.sort((a, b) => precoNumero(b.preco) - precoNumero(a.preco));

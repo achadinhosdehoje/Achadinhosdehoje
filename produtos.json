@@ -1,11 +1,21 @@
 [
   {
+    "nome": "Fone de Ouvido Bluetooth X55 para Dormir",
+    "categoria": "Áudio",
+    "loja": "Shopee",
+    "preco": "R$ 23,98",
+    "precoAntigo": "R$ 50,00",
+    "img": "https://constantefit.com.br/cdn/shop/files/6_11zon_2_900x.webp?v=1785298369",
+    "link": "https://br.shp.ee/65NKktVt"
+  },
+  {
     "nome": "Limpador de Vidros Keins 3 em 1 Sem Fio",
     "categoria": "Casa e Ferramentas",
     "preco": "R$ 189,99",
     "precoAntigo": "R$ 399",
     "img": "https://felizlar.com.br/cdn/shop/files/sg-11134201-820lc-mnk2iw5snhfk54.webp?v=1779408069&width=1920",
-    "link": "https://meli.la/2Wjv2wp"
+    "link": "https://meli.la/2Wjv2wp",
+    "loja": "Mercado Livre"
   },
   {
     "nome": "Fones Oppo Enco Buds3",
@@ -13,7 +23,8 @@
     "preco": "R$ 399",
     "precoAntigo": "R$ 598,90",
     "img": "imagens/oppo.jpg",
-    "link": "https://meli.la/1xBxRtS"
+    "link": "https://meli.la/1xBxRtS",
+    "loja": "Mercado Livre"
   },
   {
     "nome": "Kit Ferramentas 58 Peças Cietec",
@@ -21,7 +32,8 @@
     "preco": "R$ 136,24",
     "precoAntigo": "R$ 159,90",
     "img": "imagens/kit-58pcs.jpg",
-    "link": "https://meli.la/2TBjLMD"
+    "link": "https://meli.la/2TBjLMD",
+    "loja": "Mercado Livre"
   },
   {
     "nome": "Smart TV Philco 32\" Roku",
@@ -29,7 +41,8 @@
     "preco": "R$ 1.099",
     "precoAntigo": "R$ 1.299",
     "img": "imagens/philco-32.jpg",
-    "link": "https://meli.la/1VPbEqW"
+    "link": "https://meli.la/1VPbEqW",
+    "loja": "Mercado Livre"
   },
   {
     "nome": "Caixa de Som Inteligente Alaxe Bluetooth",
@@ -37,7 +50,8 @@
     "preco": "R$ 65,99",
     "precoAntigo": "R$ 135",
     "img": "imagens/alexa.jpg",
-    "link": "https://meli.la/1QHxaUj"
+    "link": "https://meli.la/1QHxaUj",
+    "loja": "Mercado Livre"
   },
   {
     "nome": "Caixa de Som PulseBox 3 1400W",
@@ -46,7 +60,8 @@
     "precoAntigo": "R$ 1.549",
     "obs": "no Pix",
     "img": "imagens/pulsebox.jpg",
-    "link": "https://meli.la/1zFMo5j"
+    "link": "https://meli.la/1zFMo5j",
+    "loja": "Mercado Livre"
   },
   {
     "nome": "Óculos VR Box 2.0",
@@ -54,7 +69,8 @@
     "preco": "R$ 64,98",
     "precoAntigo": "R$ 102,99",
     "img": "imagens/vrbox.jpg",
-    "link": "https://meli.la/1Mur1wE"
+    "link": "https://meli.la/1Mur1wE",
+    "loja": "Mercado Livre"
   },
   {
     "nome": "Samsung Galaxy S25 5G 256GB",
@@ -62,7 +78,8 @@
     "preco": "R$ 3.693",
     "obs": "no Pix",
     "img": "imagens/galaxy-s25.jpg",
-    "link": "https://meli.la/11NZrW2"
+    "link": "https://meli.la/11NZrW2",
+    "loja": "Mercado Livre"
   },
   {
     "nome": "iPhone 18 Pro Max 512GB",
@@ -70,14 +87,16 @@
     "preco": "R$ 12.324",
     "precoAntigo": "R$ 14.499",
     "img": "imagens/iphone-18.jpg",
-    "link": "https://meli.la/2ykWXcC"
+    "link": "https://meli.la/2ykWXcC",
+    "loja": "Mercado Livre"
   },
   {
     "nome": "Power Bank MagSafe 10.000mAh",
     "categoria": "Acessórios",
     "preco": "R$ 36,15",
     "img": "imagens/powerbank-magsafe.jpg",
-    "link": "https://meli.la/11AvVLu"
+    "link": "https://meli.la/11AvVLu",
+    "loja": "Mercado Livre"
   },
   {
     "nome": "Headphone Bluetooth Dapon H02D",
@@ -85,7 +104,8 @@
     "preco": "R$ 75,66",
     "precoAntigo": "R$ 149",
     "img": "imagens/headphone-dapon.jpg",
-    "link": "https://meli.la/2FzbuHx"
+    "link": "https://meli.la/2FzbuHx",
+    "loja": "Mercado Livre"
   },
   {
     "nome": "Power Bank 20.000mAh 22,5W",
@@ -93,6 +113,7 @@
     "preco": "R$ 72,90",
     "precoAntigo": "R$ 109,90",
     "img": "imagens/powerbank-20000.jpg",
-    "link": "https://meli.la/2yebadn"
+    "link": "https://meli.la/2yebadn",
+    "loja": "Mercado Livre"
   }
 ]
